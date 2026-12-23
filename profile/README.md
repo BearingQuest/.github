@@ -13,7 +13,7 @@ Open-source projects from Dusten Harrison: security training, risk management an
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Risk Trainer](https://github.com/BearingQuest/risk-trainer) | A no-login web app that teaches security risk prioritization | Publicly hosted |
+| [Risk Trainer](https://github.com/BearingQuest/risk-trainer) | A no-login web app that teaches security risk prioritization, live at [risktrainer.bearingquest.com](https://risktrainer.bearingquest.com) | Publicly hosted |
 | [QuestVector](https://github.com/BearingQuest/questvector) | A local-first career-management CLI and desktop app | Proof of concept |
 | [QuestCast](https://github.com/BearingQuest/questcast) | Daily X and LinkedIn post drafts from one recent source; nothing is published unless you ask | Personal use |
 | [Bearing Register](https://github.com/BearingQuest/risk-register) | An open-source, GRC-as-code risk register | Planning stage |
@@ -36,4 +36,4 @@ flowchart LR
 
 Merges, releases, deploys and content approval are reserved for the owner.
 
-[bearingquest.com](https://bearingquest.com) · [Signal Over Noise (blog)](https://dustenharrison.blogspot.com) · [LinkedIn](https://www.linkedin.com/in/dustenharrison)
+[bearingquest.com](https://bearingquest.com) · [Blog](https://bearingquest.com/blog/) · [LinkedIn](https://www.linkedin.com/in/dustenharrison)
